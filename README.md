@@ -33,6 +33,7 @@ Updated daily · [every PR →](https://bernardogv.com/upstream/)
 - **[proton-mcp-server](https://github.com/bernardogv/proton-mcp-server)**: email for AI agents over Proton Bridge, with preview-before-send guardrails.
 - **[claude-homelab-plugin](https://github.com/bernardogv/claude-homelab-plugin)**: a skill, slash commands, an operator subagent and an SSH MCP server with guardrails, gated by `claude plugin eval` suites on every release.
 - **Local-model delegation**: Claude scopes and verifies; a coder model on a DGX Spark writes the code in an isolated worktree; tests that must fail first decide what gets committed.
+- **[nightjar](https://github.com/bernardogv/nightjar)**: a 32-bit computer you can see inside, in a web page: its own emulator, language, compiler, OS and 86 programs, and it can rebuild itself. [Turn it on](https://bernardogv.github.io/nightjar/).
 
 #### The lab
 
